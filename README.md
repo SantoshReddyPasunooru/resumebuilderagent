@@ -1,39 +1,36 @@
-AI-Powered Resume Builder & ATS Optimization Agent
+## Resume ATS Platform (React + FastAPI)
 
-A Streamlit-based AI application that helps users build and optimize resumes for Applicant Tracking Systems (ATS).
+This project is now split into:
+- `backend/` FastAPI API server
+- `frontend/` React (Vite) web app
 
-🚀 Live Demo
-👉 [https://ai-resume-builder-ats.streamlit.app](https://ruhinborkar-ai-resume-builder-agent-app-4gd9jl.streamlit.app/)
+The backend reuses your existing Python resume pipeline:
+- template generation from uploaded DOCX
+- ATS-targeted resume enhancement (OpenRouter / Grok)
+- placeholder filling + final DOCX/PDF generation
+- per-user metadata storage
 
-# AI-Powered Resume Builder & ATS Optimization Agent
+### Run
 
-✨ Features
-- Upload resume (PDF) or paste resume text
-- Paste optional Job Description for targeted ATS scoring
-- ATS score calculation (generic + JD-based)
-- AI-powered resume enhancement (OpenAI)
-- Live ATS score improvement tracking
-- AI feedback suggestions
-- Simple, clean Streamlit UI
+1. Install Python dependencies:
+```bash
+pip install -r requirements.txt
+```
 
-🧠 System Flow
-1. User uploads or pastes resume
-2. (Optional) Job description is provided
-3. Resume is parsed and scored using ATS logic
-4. AI enhances content for clarity, keywords, and tone
-5. Updated ATS score is displayed
-6. Final optimized resume is shown
+2. Start backend:
+```bash
+cd backend
+uvicorn main:app --reload --host 127.0.0.1 --port 8000
+```
 
-🛠 Tech Stack
-- Python
-- Streamlit
-- OpenAI API
-- PDF Parsing (pdfplumber)
+3. Start frontend:
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-🔐 Security
-- API keys are managed using Streamlit Secrets
-- No sensitive keys are stored in the repository
-
-📦 Deployment
-- Deployed on **Streamlit Cloud**
+4. Open:
+- Frontend: `http://127.0.0.1:5173`
+- Backend API: `http://127.0.0.1:8000`
 

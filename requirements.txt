@@ -1,3 +1,14 @@
 streamlit
 pdfplumber
+reportlab
+docxtpl
+docx2pdf
+python-docx
+pdf2docx
+fastapi
+uvicorn
+python-multipart
+pyodbc
+azure-identity
 openai
+azure-identity

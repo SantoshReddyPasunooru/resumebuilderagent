@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+# Virtual envs
+.venv/
+venv/
+# Env / secrets
+.env
+.env.*
+.streamlit/secrets.toml
+# Logs and artifacts
+artifacts/
+backend_logs/
+backend_logs_latest/
+*_logs.zip
+*_logs_latest.zip
+*_logs_latest2.zip
+# Build/temporary
+_backend_deploy/
+.DS_Store
+Thumbs.db# Node
+frontend/node_modules/
+node_modules/
+# Frontend build
+frontend/dist/
